@@ -4,7 +4,7 @@
 
 ## スクリーンショット
 
-<!-- ここに画像を貼り付けてください -->
+<img width="3840" height="1854" alt="CDB43448-0271-485A-A8CB-9467C654B053" src="https://github.com/user-attachments/assets/c7b7bd77-7596-4287-88ae-02c67d7d9052" />
 
 ## 機能
 
